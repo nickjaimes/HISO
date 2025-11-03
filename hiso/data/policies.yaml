@@ -1,0 +1,12 @@
+- name: SAFE
+  temp: 0.2
+  tool_use: allowlist_only
+  max_parallel: 1
+- name: BALANCED
+  temp: 0.5
+  tool_use: allowlist+review
+  max_parallel: 2
+- name: AGGRESSIVE
+  temp: 0.9
+  tool_use: open
+  max_parallel: 3

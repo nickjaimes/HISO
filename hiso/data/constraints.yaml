@@ -1,0 +1,7 @@
+device_profile: edge_mac2015
+limits:
+  K_max: 0.20
+  E_max: 50
+  M_max: 6
+  L_max: 300
+  C_max: 0.05
