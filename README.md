@@ -37,3 +37,28 @@ See `canvas` document for the full v1.0 spec. This repo is a minimal runnable st
 - v0.2: Bayesian Optimization, Pareto view, hot‑reload  
 - v0.3: Evolutionary multi‑objective, distributed trials  
 - v1.0: Audited governance, SG‑CODE CLI skin
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `pyproject.toml`
+2. `hiso/__init__.py`
+3. `hiso/core/`
+   - `controller.py`
+   - `safety.py`
+   - `sandbox.py`
+   - `scoring.py`
+4. `hiso/optimizers/`
+   - `bandit.py`
+5. `hiso/adapters/`
+   - `actuators.py`
+   - `eagle.py`
+   - `sg_hims.py`
+   - `trinity.py`
+6. `hiso/ui/`
+   - `cli.py`
+7. `hiso/data/`
+   - `constraints.yaml`
+   - `policies.yaml`
+   - `weights.yaml`
